@@ -1,20 +1,22 @@
 /* Deka Works Studio
-   White page, black type and buttons. The only color comes from the apps. */
+   White page with one Deka blue. Each app keeps its own color. */
 
 @font-face {
-  font-family: Figtree;
-  src: url("assets/fonts/figtree-latin-wght-normal.woff2") format("woff2");
-  font-weight: 300 900;
+  font-family: "Instrument Sans";
+  src: url("assets/fonts/instrument-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
   font-display: swap;
 }
 
 :root {
   color-scheme: light;
   --white: #ffffff;
-  --ink: #111111;
-  --soft: #55555a;
-  --line: #dcdcdf;
-  --grey: #f4f4f5;
+  --blue: #1b3bff;
+  --blue-dark: #1229bf;
+  --ink: #0d1130;
+  --soft: #4c5170;
+  --line: #d9dcec;
+  --grey: #f1f3ff;
   --kinties: #d1fae5;
   --bride: #f8e3e4;
   --floarte: #fde4d3;
@@ -32,7 +34,7 @@ body {
   margin: 0;
   background: var(--white);
   color: var(--ink);
-  font: 1.0625rem/1.55 Figtree, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font: 1.0625rem/1.55 "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 h1,
@@ -46,7 +48,7 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(2.5rem, 5.6vw, 4.25rem);
+  font-size: clamp(2.5rem, 4.7vw, 3.95rem);
   line-height: 1.03;
   letter-spacing: -0.035em;
 }
@@ -100,16 +102,16 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-size: 1.22rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
   text-decoration: none;
 }
 
 .brand-mark {
   display: block;
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 29px;
 }
 
 .site-nav {
@@ -152,19 +154,19 @@ a {
   justify-content: center;
   min-height: 50px;
   padding: 0.65rem 1.5rem;
-  border: 1.5px solid var(--ink);
-  border-radius: 999px;
-  background: var(--ink);
+  border: 1.5px solid var(--blue);
+  border-radius: 12px;
+  background: var(--blue);
   color: var(--white);
-  font: 600 1.0625rem/1.2 Figtree, system-ui, sans-serif;
+  font: 600 1.0625rem/1.2 "Instrument Sans", system-ui, sans-serif;
   text-align: center;
   text-decoration: none;
   cursor: pointer;
 }
 
 .btn:hover {
-  background: #3a3a3d;
-  border-color: #3a3a3d;
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
 }
 
 .btn-sm {
@@ -175,103 +177,85 @@ a {
 
 .btn-ghost {
   background: transparent;
-  color: var(--ink);
+  color: var(--blue);
 }
 
 .btn-ghost:hover {
   background: var(--grey);
-  border-color: var(--ink);
+  border-color: var(--blue);
 }
 
-/* First screen */
+.btn-white {
+  border-color: var(--white);
+  background: var(--white);
+  color: var(--blue);
+}
+
+.btn-white:hover {
+  border-color: var(--grey);
+  background: var(--grey);
+}
+
+/* First screen: Deka blue, with the three real apps standing in it */
 .hero {
-  padding: clamp(2.2rem, 5vw, 4.25rem) 0 clamp(2rem, 3.5vw, 3rem);
-}
-
-.hero h1 {
-  max-width: 15.5em;
-}
-
-.hero p {
-  margin-top: 1.1rem;
-  color: var(--soft);
-  font-size: clamp(1.15rem, 1.8vw, 1.35rem);
-}
-
-/* App tiles */
-.tiles {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-}
-
-.tile {
-  display: flex;
-  flex-direction: column;
   overflow: hidden;
-  padding: 1.9rem 1.9rem 0;
-  border-radius: 24px;
+  background: var(--blue);
+  color: var(--white);
 }
 
-.tile-kinties {
-  background: var(--kinties);
-}
-
-.tile-bride {
-  background: var(--bride);
-}
-
-.tile-floarte {
-  background: var(--floarte);
-}
-
-.tile-name {
-  display: flex;
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
   align-items: center;
-  gap: 0.6rem;
-  font-size: 1.0625rem;
-  font-weight: 600;
-  letter-spacing: 0;
 }
 
-.tile-name img {
-  width: 34px;
-  height: 34px;
-  object-fit: contain;
+.hero-text {
+  padding: clamp(3rem, 7vw, 6.5rem) 0;
 }
 
-.tile-floarte .tile-name img {
-  border-radius: 8px;
+.hero-text p {
+  max-width: 27rem;
+  margin-top: 1.4rem;
+  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
 }
 
-.tile-line {
-  min-height: 2.2em;
-  margin-top: 1.1rem;
-  font-size: clamp(1.6rem, 2.3vw, 1.95rem);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
-  text-wrap: balance;
+.hero-text .btn {
+  margin-top: 2rem;
 }
 
-.tile-more {
-  min-height: 4.65em;
-  margin-top: 0.7rem;
+.hero-phones {
+  position: relative;
+  align-self: end;
+  height: clamp(400px, 46vw, 580px);
 }
 
-.tile .btn {
-  align-self: flex-start;
-  margin-top: 1rem;
+.hero-phones .phone {
+  position: absolute;
+  bottom: 0;
+  width: 39%;
+  height: 78%;
+}
+
+.hero-phones .phone:nth-child(1) {
+  left: 0;
+}
+
+.hero-phones .phone:nth-child(2) {
+  z-index: 1;
+  left: 30.5%;
+  height: 89%;
+}
+
+.hero-phones .phone:nth-child(3) {
+  right: 0;
 }
 
 .phone {
-  width: min(270px, 84%);
-  height: 390px;
-  margin: 2.2rem auto 0;
   overflow: hidden;
-  border: 9px solid var(--ink);
+  border: clamp(6px, 0.7vw, 9px) solid var(--ink);
   border-bottom: 0;
-  border-radius: 38px 38px 0 0;
+  border-radius: clamp(26px, 3vw, 40px) clamp(26px, 3vw, 40px) 0 0;
   background: var(--white);
 }
 
@@ -279,6 +263,97 @@ a {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* One wide band for each app, in the app's own color */
+.app-band {
+  overflow: hidden;
+}
+
+.band-kinties {
+  background: var(--kinties);
+}
+
+.band-bride {
+  background: var(--bride);
+}
+
+.band-floarte {
+  background: var(--floarte);
+}
+
+.band-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+}
+
+.band-bride .band-grid {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+}
+
+.band-bride .band-text {
+  order: 2;
+}
+
+.band-text {
+  padding: clamp(3rem, 7vw, 6rem) 0;
+}
+
+.app-name {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.3rem;
+  font-size: 1.3rem;
+  letter-spacing: -0.01em;
+}
+
+.app-name img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.band-floarte .app-name img {
+  border-radius: 12px;
+}
+
+.band-line {
+  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+  font-weight: 650;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.band-text p:not(.band-line) {
+  max-width: 26rem;
+  margin-top: 1.1rem;
+  font-size: 1.2rem;
+}
+
+.band-text .btn {
+  margin-top: 1.8rem;
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+.band-phones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.9rem, 2.2vw, 1.75rem);
+  align-self: end;
+  align-items: end;
+}
+
+.band-phones .phone {
+  height: clamp(300px, 38vw, 500px);
+}
+
+.band-phones .phone:nth-child(2) {
+  height: clamp(250px, 32vw, 420px);
 }
 
 /* Sections */
@@ -348,8 +423,17 @@ a {
   letter-spacing: 0;
 }
 
+.thanks {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.thanks .section-copy {
+  color: var(--white);
+}
+
 .thanks .btn {
-  margin-top: 1.6rem;
+  margin-top: 1.8rem;
 }
 
 /* Questions */
@@ -481,7 +565,7 @@ details p {
   border-radius: 999px;
   background: var(--white);
   color: var(--ink);
-  font: 600 1rem Figtree, sans-serif;
+  font: 600 1rem "Instrument Sans", sans-serif;
   cursor: pointer;
   visibility: hidden;
 }
@@ -567,29 +651,36 @@ details p {
   color: var(--soft);
 }
 
-@media (max-width: 960px) {
-  .tiles {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .tile {
-    padding: 1.7rem 1.6rem 0;
-  }
-
-  .tile-line,
-  .tile-more {
-    min-height: 0;
-  }
-
-  .phone {
-    height: 340px;
-    margin-top: 1.9rem;
-  }
-}
-
 @media (max-width: 760px) {
-  .split {
+  .split,
+  .hero-grid,
+  .band-grid,
+  .band-bride .band-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-text {
+    padding: 2.6rem 0 0.6rem;
+  }
+
+  .hero-phones {
+    height: 86vw;
+  }
+
+  .band-bride .band-text {
+    order: 0;
+  }
+
+  .band-text {
+    padding: 2.8rem 0 0.4rem;
+  }
+
+  .band-phones .phone {
+    height: 74vw;
+  }
+
+  .band-phones .phone:nth-child(2) {
+    height: 64vw;
   }
 
   .nav-toggle {

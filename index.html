@@ -97,14 +97,14 @@
 }
     </script>
 
-    <link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header" id="top">
       <div class="container nav-wrap">
         <a class="brand" href="#top" aria-label="Deka Works Studio home">
-          <img class="brand-mark" src="assets/logos/logo-icon.svg" alt="" width="28" height="28" />
+          <img class="brand-mark" src="assets/logos/deka-mark.svg" alt="" width="28" height="29" />
           <span>Deka Works Studio</span>
         </a>
         <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -121,37 +121,66 @@
 
     <main>
       <section class="hero">
-        <div class="container">
-          <h1>Apps for family, weddings and getting things done.</h1>
-          <p>Simple to use. Tested by real people. Free to start.</p>
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1>Apps for family, weddings and getting things done.</h1>
+            <p>Simple to use. Tested by real people. Free to start.</p>
+            <a class="btn btn-white" href="#apps">See the apps</a>
+          </div>
+          <div class="hero-phones">
+            <div class="phone"><img src="assets/screens/bride-dress.webp" alt="The Bride Society dress up screen" width="600" height="1300" /></div>
+            <div class="phone"><img src="assets/screens/kinties-home.webp" alt="Kinties home screen for a family reunion" width="720" height="1558" /></div>
+            <div class="phone"><img src="assets/screens/floarte-viewer.webp" alt="FloArte showing a birthday plan as a flowchart" width="540" height="1018" /></div>
+          </div>
         </div>
       </section>
 
-      <section id="apps" aria-label="Our apps">
-        <div class="container tiles">
-          <article class="tile tile-kinties" id="kinties">
-            <h2 class="tile-name"><img src="assets/apps/kinties-logo.webp" alt="" width="320" height="320" />Kinties</h2>
-            <p class="tile-line">A private place for your family.</p>
-            <p class="tile-more">Chat, share photos and plan the reunion. Only family gets in.</p>
-            <a class="btn" href="https://play.google.com/store/apps/details?id=com.kinties.app" target="_blank" rel="noopener">Get Kinties</a>
-            <div class="phone"><img src="assets/screens/kinties.webp" alt="Kinties home screen with a family reunion and who is coming" width="869" height="1296" /></div>
-          </article>
-          <article class="tile tile-bride" id="the-bride-society">
-            <h2 class="tile-name"><img src="assets/apps/tbs-logo.webp" alt="" width="275" height="320" />The Bride Society</h2>
-            <p class="tile-line">Your whole wedding in one place.</p>
-            <p class="tile-more">Plan it, dress it up and stay on budget with Glimmer by your side. Coming soon to Google Play.</p>
-            <a class="btn" href="https://thebridesociety.co/quiz" target="_blank" rel="noopener">Take the style quiz</a>
-            <div class="phone"><img src="assets/screens/bride-society.webp" alt="The Bride Society home screen with a wedding countdown and next step" width="600" height="1300" /></div>
-          </article>
-          <article class="tile tile-floarte" id="floarte">
-            <h2 class="tile-name"><img src="assets/apps/floarte-logo.webp" alt="" width="320" height="320" />FloArte</h2>
-            <p class="tile-line">See your plan one step at a time.</p>
-            <p class="tile-more">Tell it what you are planning and it draws the steps for you.</p>
-            <a class="btn" href="https://play.google.com/store/apps/details?id=com.floarte.myapp" target="_blank" rel="noopener">Get FloArte</a>
-            <div class="phone"><img src="assets/screens/floarte.webp" alt="FloArte showing a birthday party plan as a flowchart" width="540" height="1018" /></div>
-          </article>
-        </div>
-      </section>
+      <div id="apps">
+        <section class="app-band band-kinties" id="kinties">
+          <div class="container band-grid">
+            <div class="band-text">
+              <h2 class="app-name"><img src="assets/apps/kinties-logo.webp" alt="" width="320" height="320" />Kinties</h2>
+              <p class="band-line">A private place for your family.</p>
+              <p>Chat, share photos and plan the reunion. Only family gets in.</p>
+              <a class="btn" href="https://play.google.com/store/apps/details?id=com.kinties.app" target="_blank" rel="noopener">Get Kinties</a>
+            </div>
+            <div class="band-phones">
+              <div class="phone"><img src="assets/screens/kinties-chat.webp" alt="Kinties family chat" width="720" height="1558" /></div>
+              <div class="phone"><img src="assets/screens/kinties-schedule.webp" alt="Kinties reunion schedule" width="720" height="1558" /></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="app-band band-bride" id="the-bride-society">
+          <div class="container band-grid">
+            <div class="band-text">
+              <h2 class="app-name"><img src="assets/apps/tbs-logo.webp" alt="" width="275" height="320" />The Bride Society</h2>
+              <p class="band-line">Your whole wedding in one place.</p>
+              <p>Plan it, dress it up and stay on budget with Glimmer by your side. Coming soon to Google Play.</p>
+              <a class="btn" href="https://thebridesociety.co/quiz" target="_blank" rel="noopener">Take the style quiz</a>
+            </div>
+            <div class="band-phones">
+              <div class="phone"><img src="assets/screens/bride-home.webp" alt="The Bride Society countdown and next step" width="600" height="1300" /></div>
+              <div class="phone"><img src="assets/screens/bride-glimmer.webp" alt="Glimmer answering a bride" width="600" height="1300" /></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="app-band band-floarte" id="floarte">
+          <div class="container band-grid">
+            <div class="band-text">
+              <h2 class="app-name"><img src="assets/apps/floarte-logo.webp" alt="" width="320" height="320" />FloArte</h2>
+              <p class="band-line">See your plan one step at a time.</p>
+              <p>Tell it what you are planning and it draws the steps for you.</p>
+              <a class="btn" href="https://play.google.com/store/apps/details?id=com.floarte.myapp" target="_blank" rel="noopener">Get FloArte</a>
+            </div>
+            <div class="band-phones">
+              <div class="phone"><img src="assets/screens/floarte-canvas.webp" alt="FloArte steps with yes and no paths" width="540" height="1018" /></div>
+              <div class="phone"><img src="assets/screens/floarte-describe.webp" alt="FloArte asking what you are planning" width="540" height="1018" /></div>
+            </div>
+          </div>
+        </section>
+      </div>
 
       <section class="section" id="easy-to-use">
         <div class="container split">
@@ -186,11 +215,11 @@
         <div class="container">
           <h2>Thank you for being here</h2>
           <p class="section-copy">We are a small independent studio. Our apps get better because real people use them and tell us the truth.</p>
-          <a class="btn" href="app-testers.html">Become a tester</a>
+          <a class="btn btn-white" href="app-testers.html">Become a tester</a>
         </div>
       </section>
 
-      <section class="section section-grey" id="faq">
+      <section class="section" id="faq">
         <div class="container faq">
           <h2>Questions</h2>
           <details>
@@ -220,7 +249,7 @@
         </div>
       </section>
 
-      <section class="section" id="contact">
+      <section class="section section-grey" id="contact">
         <div class="container split">
           <div>
             <h2>Contact us</h2>
