@@ -466,6 +466,26 @@ a {
   font-weight: 650;
 }
 
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.8rem;
+}
+
+.btn-row .btn {
+  margin-top: 0;
+}
+
+.band-text .btn-ghost {
+  background: transparent;
+  color: var(--ink);
+}
+
+.band-text .btn-ghost:hover {
+  background: var(--grey);
+}
+
 .band-phones .phone {
   position: relative;
   z-index: 1;
