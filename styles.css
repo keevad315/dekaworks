@@ -2,6 +2,13 @@
    White page with one Deka blue. Each app keeps its own color. */
 
 @font-face {
+  font-family: "Shantell Sans";
+  src: url("assets/fonts/shantell-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Instrument Sans";
   src: url("assets/fonts/instrument-sans-latin-wght-normal.woff2") format("woff2");
   font-weight: 400 700;
@@ -312,6 +319,69 @@ a {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* The handwritten card */
+.why {
+  overflow: hidden;
+  padding: clamp(4rem, 8vw, 7rem) 5%;
+  background: #ffe9b0;
+}
+
+.note {
+  position: relative;
+  max-width: 45rem;
+  margin: auto;
+  padding: clamp(2.6rem, 6vw, 4.4rem) clamp(1.5rem, 6vw, 4.5rem) clamp(2.2rem, 5vw, 3.6rem);
+  border-radius: 6px;
+  background: #fffdf8;
+  box-shadow: 0 18px 40px rgba(140, 92, 10, 0.22);
+  font-family: "Shantell Sans", "Instrument Sans", sans-serif;
+  transform: rotate(-1.2deg);
+}
+
+/* Two strips of tape */
+.note::before,
+.note::after {
+  position: absolute;
+  top: -17px;
+  width: 118px;
+  height: 36px;
+  content: "";
+}
+
+.note::before {
+  left: 7%;
+  background: var(--coral);
+  transform: rotate(-7deg);
+}
+
+.note::after {
+  right: 7%;
+  background: var(--mint);
+  transform: rotate(6deg);
+}
+
+.note h2 {
+  color: var(--blue);
+  font-family: inherit;
+  font-size: clamp(2.3rem, 5vw, 3.4rem);
+  font-weight: 700;
+}
+
+.note p {
+  text-wrap: pretty;
+  margin: 1.15rem 0 0;
+  font-size: clamp(1.15rem, 1.9vw, 1.375rem);
+  line-height: 1.55;
+}
+
+.note-heart {
+  display: block;
+  width: 46px;
+  margin: 1.4rem 0 0 auto;
+  fill: var(--coral);
+  transform: rotate(-10deg);
 }
 
 /* One wide band for each app, in the app's own color */
@@ -811,6 +881,17 @@ details p {
 
   .confetti .roomy {
     display: none;
+  }
+
+  .note {
+    transform: none;
+  }
+
+  .note::before,
+  .note::after {
+    width: 84px;
+    height: 28px;
+    top: -13px;
   }
 
   .roses {
