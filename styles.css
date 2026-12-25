@@ -1,5 +1,5 @@
 /* Deka Works Studio
-   White page with the four cut paper colors from the Deka logo. Each app keeps its own color. */
+   White page with the four colors from the Deka logo. Each app keeps its own color. */
 
 @font-face {
   font-family: "Shantell Sans";
@@ -18,13 +18,13 @@
 :root {
   color-scheme: light;
   --white: #ffffff;
-  --navy: #23356f;
-  --navy-dark: #182654;
-  --gold: #d9912a;
-  --gold-light: #f3b04a;
-  --brick: #c4472e;
-  --green: #1f6f63;
-  --ink: #17203f;
+  --navy: #1b2a5c;
+  --navy-dark: #111c42;
+  --gold: #e3a01a;
+  --gold-light: #f5b83d;
+  --pink: #e85d8a;
+  --teal: #0f8a80;
+  --ink: #141d3f;
   --soft: #4a5270;
   --line: #d8dce8;
   --grey: #eef1f8;
@@ -122,7 +122,7 @@ a {
 .brand-logo {
   display: block;
   width: auto;
-  height: 30px;
+  height: 28px;
 }
 
 .site-nav {
@@ -207,7 +207,7 @@ a {
   background: var(--grey);
 }
 
-/* Paper scraps, like what is left after cutting out the logo */
+/* Small shapes from the logo */
 .shapes {
   position: absolute;
 }
@@ -227,13 +227,10 @@ a {
 
 .c-navy { fill: var(--navy); }
 .c-gold2 { fill: var(--gold-light); }
-.c-brick { fill: var(--brick); }
-.c-green { fill: var(--green); }
+.c-pink { fill: var(--pink); }
+.c-teal { fill: var(--teal); }
 .c-white { fill: var(--white); }
 .c-gold { fill: #c99a3b; }
-/* A little brighter on navy so every scrap shows */
-.hero .c-brick { fill: #f0785a; }
-.hero .c-green { fill: #6cc2ac; }
 
 /* First screen: Deka navy, with the three real apps standing in it */
 .hero {
@@ -311,7 +308,7 @@ a {
 .why {
   overflow: hidden;
   padding: clamp(4rem, 8vw, 7rem) 5%;
-  background: var(--green);
+  background: var(--teal);
 }
 
 .note {
@@ -338,7 +335,7 @@ a {
 
 .note::before {
   left: 7%;
-  background: var(--brick);
+  background: var(--pink);
   transform: rotate(-7deg);
 }
 
@@ -381,10 +378,13 @@ a {
   transition: transform 1.1s cubic-bezier(0.2, 0.9, 0.3, 1.05);
 }
 
-.apart .cut-d { transform: translate(-26px, 60px) rotate(-38deg); }
-.apart .cut-e { transform: translate(18px, -64px) rotate(28deg); }
-.apart .cut-k { transform: translate(44px, 58px) rotate(-24deg); }
-.apart .cut-a { transform: translate(96px, -34px) rotate(42deg); }
+.apart .piece-1 { transform: translate(-30px, 70px) rotate(-60deg); }
+.apart .piece-2 { transform: translate(10px, -70px) rotate(35deg); }
+.apart .piece-3 { transform: translate(60px, 92px) rotate(-50deg); }
+.apart .piece-4 { transform: translate(-70px, -60px) rotate(75deg); }
+.apart .piece-5 { transform: translate(50px, -56px) rotate(-30deg); }
+.apart .piece-6 { transform: translate(-10px, 78px) rotate(80deg); }
+.apart .piece-7 { transform: translate(70px, -30px) rotate(50deg); }
 
 /* One wide band for each app, in the app's own color */
 .app-band {
@@ -575,6 +575,26 @@ a {
   text-align: center;
 }
 
+.hero-art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.tiles {
+  position: absolute;
+  top: 0;
+  width: auto;
+  height: 100%;
+}
+
+.tiles-left { left: 0; }
+.tiles-right { right: 0; }
+.tiles-row { display: none; }
+
 .thanks .container {
   position: relative;
   z-index: 1;
@@ -589,6 +609,7 @@ a {
 }
 
 .thanks p {
+  text-wrap: pretty;
   max-width: 34rem;
   margin: 1.6rem auto 0;
   font-size: clamp(1.2rem, 1.8vw, 1.45rem);
@@ -622,19 +643,18 @@ a {
 }
 
 .cards li {
-  padding: 1.05rem 1.6rem;
+  padding: 1.05rem 2rem 1.05rem 1.5rem;
+  border-radius: 0 999px 999px 0;
   background: var(--white);
   font-size: clamp(1.2rem, 2vw, 1.5rem);
   font-weight: 650;
 }
 
-.cards li:nth-child(4n + 1) { background: var(--brick); color: var(--white); }
+.cards li:nth-child(4n + 1) { background: var(--pink); }
 .cards li:nth-child(4n + 2) { background: var(--white); }
-.cards li:nth-child(4n + 3) { background: var(--green); color: var(--white); }
+.cards li:nth-child(4n + 3) { background: var(--teal); color: var(--white); }
 .cards li:nth-child(4n + 4) { background: var(--gold-light); }
 
-.cards li:nth-child(odd) { clip-path: polygon(0 6%, 98% 0, 100% 93%, 2% 100%); }
-.cards li:nth-child(even) { clip-path: polygon(2% 0, 100% 7%, 98% 100%, 0 95%); }
 
 .joy-list li {
   display: flex;
@@ -646,13 +666,13 @@ a {
   flex: none;
   width: 20px;
   height: 20px;
-  clip-path: polygon(6% 0, 64% 4%, 100% 40%, 92% 78%, 55% 100%, 0 95%);
-  background: var(--brick);
+  border-radius: 0 20px 20px 0;
+  background: var(--pink);
   content: "";
 }
 
 .joy-list li:nth-child(2)::before { background: var(--gold-light); }
-.joy-list li:nth-child(3)::before { background: var(--green); }
+.joy-list li:nth-child(3)::before { background: var(--teal); }
 .joy-list li:nth-child(4)::before { background: var(--navy); }
 .joy-list li:nth-child(5)::before { background: var(--gold); }
 
@@ -899,7 +919,30 @@ details p {
   color: var(--soft);
 }
 
+@media (max-width: 1100px) {
+  .tiles-left,
+  .tiles-right {
+    display: none;
+  }
+
+  .tiles-row {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 3rem;
+  }
+
+  .section.thanks {
+    padding-top: 0;
+  }
+}
+
 @media (max-width: 760px) {
+  .hero-art .roomy {
+    display: none;
+  }
+
   .split,
   .hero-grid,
   .band-grid,
@@ -909,15 +952,6 @@ details p {
 
   .confetti .roomy {
     display: none;
-  }
-
-  .hero .confetti svg {
-    top: 3% !important;
-  }
-
-  .thanks .confetti svg {
-    top: 5% !important;
-    width: 26px !important;
   }
 
   .note {

@@ -1,6 +1,6 @@
 # Deka Works logos
 
-The logo is cut paper letters. All files are vector and stay sharp at any size.
+The logo is built from seven simple shapes. All files are vector and stay sharp at any size.
 
 | File | Use it for |
 | --- | --- |
@@ -12,4 +12,4 @@ The logo is cut paper letters. All files are vector and stay sharp at any size.
 | `logo-full.png`, `og-image.png` | Search results and link previews |
 | `../favicons/favicon.svg`, `../favicons/logo-icon.png` | The D app icon |
 
-Colors: navy `#23356f`, gold `#d9912a`, brick `#c4472e`, green `#1f6f63`, light gold for the icon `#f3b04a`.
+Colors: navy `#1b2a5c`, pink `#e85d8a`, gold `#e3a01a`, teal `#0f8a80`, cream behind the icon `#f7ecd8`.
