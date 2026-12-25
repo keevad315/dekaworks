@@ -1049,3 +1049,58 @@ details p {
     margin-top: 0.6rem;
   }
 }
+
+/* The apps in their new looks */
+.band-kinties {
+  background: linear-gradient(115deg, #ffb35c 0%, #ffa988 32%, #f3d9b8 52%, #93d3c8 74%, #6bb8c9 100%);
+}
+
+.band-bride {
+  background: radial-gradient(60% 90% at 72% 20%, #fffdf9, transparent), linear-gradient(#f9f5f0, #ecdccf);
+}
+
+.band-bride .phone,
+.phone.arch {
+  border: 0;
+  padding: clamp(5px, 0.55vw, 7px) clamp(5px, 0.55vw, 7px) 0;
+  background: linear-gradient(135deg, #f3dfa6, #b98a3c 38%, #f0d999 58%, #a97a30);
+  box-shadow: 0 0 34px rgba(74, 48, 40, 0.3);
+}
+
+.band-bride .phone:not(.arch) img {
+  border-radius: clamp(20px, 2.5vw, 33px) clamp(20px, 2.5vw, 33px) 0 0;
+}
+
+.phone.arch,
+.phone.arch img {
+  border-radius: 999px 999px 0 0;
+}
+
+.phone.arch img {
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.hero-phones .phone.arch {
+  padding-right: 0;
+}
+
+/* Moved left so the Kinties phone never covers the bride */
+.hero-phones .phone.arch img {
+  width: 128%;
+  max-width: none;
+  margin-left: -28%;
+  border-radius: 0;
+  object-position: 50% 42%;
+}
+
+.hero-phones .phone.arch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  border: clamp(5px, 0.55vw, 7px) solid #d3ad5c;
+  border-bottom: 0;
+}
