@@ -1104,3 +1104,19 @@ details p {
   border: clamp(5px, 0.55vw, 7px) solid #d3ad5c;
   border-bottom: 0;
 }
+
+/* Only on the ballroom bride in The Bride Society section */
+.ai-label {
+  position: absolute;
+  left: 50%;
+  bottom: 0.9rem;
+  transform: translateX(-50%);
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(74, 27, 44, 0.9);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
