@@ -100,7 +100,7 @@
     </script>
 
     <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
   <body>
     <svg width="0" height="0" class="shapes" aria-hidden="true">
@@ -348,9 +348,8 @@
           <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
         </nav>
       </div>
+      <button class="back-to-top" id="back-to-top" type="button">Back to top</button>
     </footer>
-
-    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">Top</button>
 
     <script>
       // The logo pieces slide together the first time the note is seen.
@@ -445,14 +444,6 @@
 
       const backToTopButton = document.getElementById('back-to-top');
       if (backToTopButton) {
-        const toggleBackToTop = () => {
-          const shouldShow = window.scrollY > 320;
-          backToTopButton.classList.toggle('show', shouldShow);
-        };
-
-        window.addEventListener('scroll', toggleBackToTop, { passive: true });
-        toggleBackToTop();
-
         backToTopButton.addEventListener('click', () => {
           window.scrollTo({ top: 0, behavior: 'smooth' });
         });
